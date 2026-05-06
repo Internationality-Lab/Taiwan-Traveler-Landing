@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>臺灣旅人登陸計劃 - 專屬私人訂製</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&family=Noto+Sans+TC:wght@400;700;900&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; scroll-behavior: smooth; }
+        .serif { font-family: 'Noto Serif TC', serif; }
+        .nav-active { color: #f97316; font-weight: 900; }
+        .hero-bg { background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), url('harbin_main.jpg'); background-size: cover; background-position: center; }
+        .container-custom { max-width: 1200px; margin: 0 auto; }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <nav class="fixed w-full bg-white shadow-sm z-50 px-6 md:px-16 py-5 flex justify-between items-center border-b border-slate-100">
+        <div class="flex items-center space-x-4">
+            <img src="tt.png" alt="Logo" class="h-16 w-auto object-contain"> 
+            <div class="flex flex-col justify-center">
+                <span class="text-2xl font-black tracking-tighter text-blue-900 serif leading-none">臺灣旅人登陸計劃</span>
+                <span class="text-[11px] tracking-widest text-slate-400 font-bold uppercase mt-1">Taiwan Traveler Landing</span>
+            </div>
+        </div>
+        <div class="hidden md:flex space-x-12 items-center text-slate-500 font-bold text-xl">
+            <a href="index.html" class="nav-active">首頁</a>
+            <a href="harbin.html" class="hover:text-orange-500 transition">哈爾濱 <span class="text-xs text-red-500 italic">HOT</span></a>
+            <a href="nanjing.html" class="hover:text-orange-500 transition">南京</a>
+            <a href="guizhou.html" class="hover:text-orange-500 transition">貴州</a>
+        </div>
+        <a href="#booking-form" class="bg-blue-900 text-white px-10 py-3 rounded-full font-black text-lg shadow-xl hover:bg-blue-800 transition">立即預約</a>
+    </nav>
+
+    <header class="hero-bg h-[70vh] flex flex-col items-center justify-center text-white text-center px-6 pt-20">
+        <h1 class="text-5xl md:text-7xl font-black mb-8 serif leading-tight">專屬您的私人訂製之旅</h1>
+        <p class="text-xl md:text-2xl mb-12 max-w-3xl font-light opacity-90 leading-relaxed">深耕大陸旅遊多年，為台灣旅人打造最放心的深度體驗，重新找回旅行的「松弛感」。</p>
+        <div class="flex space-x-6">
+            <a href="harbin.html" class="bg-orange-500 text-white px-12 py-5 rounded-2xl font-black text-xl shadow-2xl transition hover:scale-105">熱門TOP1行程</a>
+            <a href="#intro" class="bg-white/20 backdrop-blur-md text-white px-12 py-5 rounded-2xl font-black text-xl transition hover:bg-white/30">訂製優勢</a>
+        </div>
+    </header>
+
+    <section id="intro" class="py-24 container-custom px-6">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-10 text-left">
+                <h2 class="text-4xl font-black text-blue-900 serif border-b-8 border-orange-500 inline-block pb-2">為什麼選擇私人訂製？</h2>
+                <p class="text-xl text-slate-600 leading-loose italic">告別團遊束縛，解決交通不便、住宿踩雷、隱形消費阱。讓您「想停就停，想玩就玩」。</p>
+                <div class="space-y-6">
+                    <div class="bg-white p-8 rounded-3xl shadow-sm feature-card">
+                        <h4 class="font-black text-2xl text-blue-900 mb-2">✨ 1v1 專屬規劃</h4>
+                        <p class="text-lg text-slate-500">行程靈活隨時調節，根據您的喜好打造，做到「我的旅行我做主」。</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl shadow-sm feature-card border-blue-900" style="border-top-color: #1e3a8a;">
+                        <h4 class="font-black text-2xl text-blue-900 mb-2">🛡️ 全程安全保障</h4>
+                        <p class="text-lg text-slate-500">專業司導隨行，熟悉當地路況與隱藏美景，避開人潮，告別被騙風險。</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl shadow-sm feature-card">
+                        <h4 class="font-black text-2xl text-blue-900 mb-2">💎 高品質零購物</h4>
+                        <p class="text-lg text-slate-500">純玩無強制消費，精選 4 鑽起跳優質酒店，享受豪華商務車出行。</p>
+                    </div>
+                </div>
+            </div>
+            <!-- 全包式服務區 -->
+                <div class="bg-blue-900 text-white p-12 rounded-[3rem] shadow-2xl space-y-8">
+                    <h2 class="text-4xl font-black serif italic underline decoration-orange-500 underline-offset-8">專為台灣旅客打造的<br>「全包式」服務</h2>
+                    <p class="text-blue-100">我們理解跨岸旅遊的繁瑣，因此提供一站式代辦，讓您拎包即可出發：</p>
+                    <ul class="space-y-4 text-lg">
+                        <li>• 台胞證代辦服務</li>
+                        <li>• 優惠機票訂購</li>
+                        <li>• 在地交通接送</li>
+                        <li>• 24 小時管家式服務</li>
+                    </ul>
+                    <div class="bg-white/10 p-6 rounded-2xl">
+                        <p class="text-sm italic"><span class="font-bold">小撇步：</span>從證件辦理、航線規劃到落地的每一餐、每一宿，我們全程為您解決。遇到任何差異或問題，專屬管家隨時待命。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 六步開啟夢想旅程區塊 -->
+        <section class="bg-slate-100 py-24">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h2 class="text-4xl font-black text-blue-900 serif mb-16 underline decoration-orange-500 underline-offset-8">六步開啟夢想旅程</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-3xl shadow-sm">
+                        <div class="text-4xl font-black text-orange-500 mb-4">01</div>
+                        <h4 class="font-bold text-xl mb-2">互相了解</h4>
+                        <p class="text-slate-500 text-sm">聯繫我們，溝通初步意向與想去的景點。</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl shadow-sm">
+                        <div class="text-4xl font-black text-orange-500 mb-4">02</div>
+                        <h4 class="font-bold text-xl mb-2">初步定制</h4>
+                        <p class="text-slate-500 text-sm">根據需求，為您出具初版行程方案。</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl shadow-sm">
+                        <div class="text-4xl font-black text-orange-500 mb-4">03</div>
+                        <h4 class="font-bold text-xl mb-2">確定細節</h4>
+                        <p class="text-slate-500 text-sm">挑選酒店檔次、車型及深度體驗項目。</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl shadow-sm">
+                        <div class="text-4xl font-black text-orange-500 mb-4">04</div>
+                        <h4 class="font-bold text-xl mb-2">行程報價</h4>
+                        <p class="text-slate-500 text-sm">透明報價，明確各項服務內容。</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl shadow-sm">
+                        <div class="text-4xl font-black text-orange-500 mb-4">05</div>
+                        <h4 class="font-bold text-xl mb-2">簽訂合同</h4>
+                        <p class="text-slate-500 text-sm">簽署正規電子合同，保障雙方權益。</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border-2 border-orange-500">
+                        <div class="text-4xl font-black text-orange-500 mb-4">06</div>
+                        <h4 class="font-bold text-xl mb-2">開啟旅程</h4>
+                        <p class="text-slate-500 text-sm">建立專屬服務群，旅行管家全程陪伴。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    <!-- 聯絡表單區塊 -->
+    <section id="booking-form" class="py-24 max-w-4xl mx-auto px-6">
+        <div class="bg-blue-900 rounded-[3.5rem] p-12 text-white text-center shadow-2xl">
+            <h3 class="text-4xl font-black mb-10 serif italic underline decoration-orange-500 underline-offset-8">立即開啟您的專屬訂製</h3>
+            <form id="tour-form" class="space-y-8 text-left">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <label class="block text-lg mb-2 font-bold">您的姓名 (必填)</label>
+                        <input type="text" id="user-name" name="name" required class="w-full p-5 rounded-2xl text-slate-800 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-lg mb-2 font-bold">聯繫方式 / Line (必填)</label>
+                        <input type="text" id="user-contact" name="contact" required class="w-full p-5 rounded-2xl text-slate-800 outline-none">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-lg mb-2 font-bold">客製服務</label>
+                    <textarea id="user-demand" name="demand" rows="4" placeholder="請輸入您的行程需求 (輸入「解鎖南京」或「解鎖貴州」以解鎖行程)..." class="w-full p-5 rounded-2xl text-slate-800 outline-none"></textarea>
+                </div>
+                <button type="submit" id="submit-btn" class="w-full bg-orange-500 text-white py-6 rounded-2xl font-black text-3xl shadow-xl hover:bg-orange-600 transition ">送出諮詢並解鎖行程</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById('tour-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const btn = document.getElementById('submit-btn');
+            const name = document.getElementById('user-name').value;
+            const contact = document.getElementById('user-contact').value;
+            const demand = document.getElementById('user-demand').value;
+            
+            // 填入您的 Google Apps Script 部署網址
+            const scriptURL = 'https://script.google.com/macros/s/AKfycbys5Hjbjrb-rTFxoog85v9qjlsyUQLYL_0m7bGw9SfbtmLEpqmmOsP_wqu_nQWUkD8zQQ/exec';
+            
+            btn.innerText = "資料傳送中...";
+            btn.disabled = true;
+
+            // 準備傳送資料
+            const formData = new FormData();
+            formData.append('name', name);
+            formData.append('contact', contact);
+            formData.append('demand', demand);
+
+            fetch(scriptURL, { 
+                method: 'POST', 
+                body: formData 
+            })
+            .then(response => {
+                // 資料成功存入試算表後，根據關鍵字跳轉
+                if (demand.includes("解鎖南京")) {
+                    window.location.href = "nanjing.html?unlock=true#day4";
+                } else if (demand.includes("解鎖貴州")) {
+                    window.location.href = "guizhou.html?unlock=true#day4";
+                } else {
+                    alert("諮詢已送出！我們的訂製師將儘速與您聯繫。");
+                    location.reload();
+                }
+            })
+            .catch(error => {
+                console.error('Error!', error.message);
+                alert("傳送失敗，請稍後再試。");
+                btn.innerText = "重新送出需求";
+                btn.disabled = false;
+            });
+        });
+    </script>
+    
+    <footer class="py-12 text-center text-slate-400 text-sm border-t bg-slate-50">
+        © 2026 臺灣旅人登陸計劃 
+    </footer>
+</body>
+</html>

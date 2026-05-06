@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>哈爾濱：北國冰雪奇緣 - 臺灣旅人登陸計劃</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&family=Noto+Sans+TC:wght@400;700;900&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; scroll-behavior: smooth; }
+        .serif { font-family: 'Noto Serif TC', serif; }
+        .nav-active { color: #f97316; font-weight: 900; }
+        .container-custom { max-width: 1200px; margin: 0 auto; }
+        .day-block { border-bottom: 2px solid #f1f5f9; padding-bottom: 4rem; margin-bottom: 4rem; }
+        .highlight { color: #1e3a8a; font-weight: 900; }
+        /* 統一圖片高度與效果 */
+        .uniform-img { height: 360px; width: 100%; object-fit: cover; border-radius: 3rem; border: 4px solid white; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <nav class="fixed w-full bg-white shadow-sm z-50 px-6 md:px-16 py-5 flex justify-between items-center border-b border-slate-100">
+        <div class="flex items-center space-x-4">
+            <img src="tt.png" alt="Logo" class="h-16 w-auto object-contain"> 
+            <div class="flex flex-col justify-center">
+                <span class="text-2xl font-black tracking-tighter text-blue-900 serif leading-none">臺灣旅人登陸計劃</span>
+                <span class="text-[11px] tracking-widest text-slate-400 font-bold uppercase mt-1">Taiwan Traveler Landing</span>
+            </div>
+        </div>
+
+        <div class="hidden md:flex space-x-12 items-center text-slate-500 font-bold text-xl">
+            <a href="index.html" class="hover:text-orange-500 transition">首頁</a>
+            <a href="harbin.html" class="nav-active">哈爾濱 <span class="text-xs text-red-500 italic">HOT</span></a>
+            <a href="nanjing.html" class="hover:text-orange-500 transition font-bold">南京</a>
+            <a href="guizhou.html" class="hover:text-orange-500 transition font-bold">貴州</a>
+        </div>
+        <a href="index.html#booking-form" class="bg-blue-900 text-white px-10 py-3 rounded-full font-black text-lg shadow-xl hover:bg-blue-800 transition">立即預約</a>
+    </nav>
+
+    <main class="pt-48 pb-24 container-custom px-8">
+        <div class="mb-12 text-left">
+            <h2 class="text-6xl font-black text-blue-900 mb-6 serif tracking-tighter leading-tight italic decoration-orange-500 underline underline-offset-8">哈爾濱：北國冰雪奇緣</h2>
+            <p class="text-3xl text-orange-500 font-black italic border-l-[12px] border-orange-500 pl-8 leading-relaxed">主推深度行程：零下 30 度的極致浪漫</p>
+        </div>
+
+        <!-- 影片跳轉：11張圖無限右滑輪播 (修正放大邊緣與持續輪播) -->
+        <div class="mb-20">
+            <div id="video-container" class="cursor-pointer relative aspect-video bg-slate-900 rounded-[3.5rem] shadow-2xl overflow-hidden group">
+                
+                <!-- 輪播容器 (寬度為 1300%) -->
+                <div id="slider" class="absolute inset-0 flex h-full" style="width: 1300%; transform: translateX(-7.692%);">
+                    <!-- 克隆最後一張圖 (11.webp) -->
+                    <div class="w-[7.692%] h-full overflow-hidden">
+                        <img src="hrb_slide_11.webp" class="slider-img w-full h-full object-cover opacity-60">
+                    </div>
+                    
+                    <!-- 正式 11 張圖 (1-5 jpg, 6-11 webp) -->
+                    <!-- 每一張圖都包在 overflow-hidden 的 div 裡，防止放大時溢出 -->
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_1.jpg" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_2.jpg" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_3.png" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_4.jpg" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_5.jpg" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_6.webp" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_7.webp" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_8.webp" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_9.webp" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_10.webp" class="slider-img w-full h-full object-cover opacity-60"></div>
+                    <div class="w-[7.692%] h-full overflow-hidden"><img src="hrb_slide_11.webp" class="slider-img w-full h-full object-cover opacity-60"></div>
+
+                    <!-- 克隆第一張圖 (1.jpg) -->
+                    <div class="w-[7.692%] h-full overflow-hidden">
+                        <img src="hrb_slide_1.jpg" class="slider-img w-full h-full object-cover opacity-60">
+                    </div>
+                </div>
+
+                <!-- 浮層內容 -->
+                <div class="absolute inset-0 flex flex-col items-center justify-center space-y-6 z-20">
+                    <div id="play-btn" class="bg-white/20 backdrop-blur-md p-8 rounded-full border border-white/30 group-hover:bg-white/40 group-hover:scale-110 transition duration-500">
+                        <svg class="w-16 h-16 text-white ml-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M4.5 2.69l11.5 7.31-11.5 7.31V2.69z"></path>
+                        </svg>
+                    </div>
+                    <span class="text-white text-3xl font-black serif italic drop-shadow-lg pointer-events-none group-hover:scale-105 transition duration-500">點擊前往觀看「哈爾濱冰雪大片」</span>
+                </div>
+
+                <!-- 底部漸層 -->
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent pointer-events-none z-10"></div>
+            </div>
+        </div>
+
+        <style>
+            #slider { transition: transform 0.8s ease-in-out; }
+            /* 修正：移入時在各自容器內放大，並隱藏溢出邊緣 */
+            #video-container:hover .slider-img { transform: scale(1.2); }
+            .slider-img { transition: transform 0.6s ease-in-out; }
+        </style>
+
+        <script>
+            const slider = document.getElementById('slider');
+            const videoContainer = document.getElementById('video-container');
+            let counter = 1; 
+            const totalItems = 13; 
+            const size = 100 / totalItems; 
+
+            function slideRight() {
+                if (counter >= 12) return;
+                counter++;
+                slider.style.transition = "transform 0.8s ease-in-out";
+                slider.style.transform = 'translateX(' + (-size * counter) + '%)';
+            }
+
+            slider.addEventListener('transitionend', () => {
+                if (counter === 12) {
+                    slider.style.transition = "none";
+                    counter = 1;
+                    slider.style.transform = 'translateX(' + (-size * counter) + '%)';
+                }
+            });
+
+            // 滑鼠移入不再停止，持續輪播
+            let slideTimer = setInterval(slideRight, 3000);
+
+            videoContainer.addEventListener('click', function() {
+                window.open('https://youtu.be/596VEhJDxhE', '_blank');
+            });
+        </script>
+
+        <div class="space-y-16">
+            <div class="day-block grid md:grid-cols-2 gap-12 items-center text-left">
+                <div class="space-y-8">
+                    <h3 class="text-4xl font-black text-blue-900 serif italic underline decoration-orange-500 underline-offset-8 italic">DAY 01 : 馳騁亞布力雪場</h3>
+                    <ul class="space-y-6 text-2xl text-slate-700 leading-relaxed font-medium">
+                        <li>⛷️ <span class="highlight">亞布力滑雪場：</span> 中國頂級滑雪場。新手推薦請教練，坐纜車上看林海雪原。</li>
+                        <li>🍲 <span class="highlight">晚餐必吃：</span> 鐵鍋燉大鵝，加玉米餅子與粉條，鵝肉軟爛入味。</li>
+                    </ul>
+                </div>
+                <img src="hrb_1.jpg" class="uniform-img">
+            </div>
+
+            <div class="day-block grid md:grid-cols-2 gap-12 items-center text-left">
+                <div class="order-2 md:order-1">
+                    <img src="hrb_2.jpg" class="uniform-img">
+                </div>
+                <div class="space-y-8 order-1 md:order-2">
+                    <h3 class="text-4xl font-black text-blue-900 serif italic underline decoration-orange-500 underline-offset-8 italic">DAY 02 : 沉浸雪鄉童話</h3>
+                    <ul class="space-y-6 text-2xl text-slate-700 leading-relaxed font-medium ml-4">
+                        <li>🐎 <span class="highlight">馬拉爬犁：</span> 蓋著花棉襖毯子穿過白樺林，體驗東北老味道。</li>
+                        <li>🍄 <span class="highlight">雪鄉：</span> 觀賞「雪蘑菇」奇觀，燈亮如童話世界。</li>
+                        <li>🍐 <span class="highlight">晚餐特色：</span> 民宿酸菜燉粉條、粘豆包、吸汁凍梨。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-block border-none grid md:grid-cols-2 gap-12 items-center text-left">
+                <div class="space-y-8">
+                    <h3 class="text-4xl font-black text-blue-900 serif italic underline decoration-orange-500 underline-offset-8 italic">DAY 03 : 暢遊冰雪大世界</h3>
+                    <ul class="space-y-6 text-2xl text-slate-700 leading-relaxed font-medium">
+                        <li>🏠 <span class="highlight">返回市區：</span> 傍晚抵達哈爾濱，晚餐必吃金黃酥脆的鍋包肉。</li>
+                        <li>🏰 <span class="highlight">晚間推薦：</span> 冰雪大世界，體驗冰雕滑梯的視覺震撼。</li>
+                    </ul>
+                </div>
+                <img src="hrb_3.jpg" class="uniform-img">
+            </div>
+
+            <div class="day-block grid md:grid-cols-2 gap-12 items-center text-left">
+                <div class="order-2 md:order-1">
+                    <img src="hrb_4.jpg" class="uniform-img">
+                </div>
+                <div class="space-y-8 order-1 md:order-2">
+                    <h3 class="text-4xl font-black text-blue-900 serif italic underline decoration-orange-500 underline-offset-8 italic">DAY 04 : 松花江冰上趣</h3>
+                    <ul class="space-y-6 text-2xl text-slate-700 leading-relaxed font-medium ml-4">
+                        <li>⛄ <span class="highlight">打卡雪人：</span> 音樂公園紅圍脖雪人。中央大街必吃馬迭爾冰棍。</li>
+                        <li>🛥️ <span class="highlight">松花江上：</span> 玩狗拉爬犁、長冰滑梯與冰上氣墊船。</li>
+                        <li>🥞 <span class="highlight">晚餐：</span> 老昌春餅或華梅西餐廳俄式罐燜牛肉。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="day-block border-none grid md:grid-cols-2 gap-12 items-center text-left">
+                <div class="space-y-8">
+                    <h3 class="text-4xl font-black text-blue-900 serif italic underline decoration-orange-500 underline-offset-8 italic">DAY 05 : 探索聖索菲亞教堂</h3>
+                    <ul class="space-y-6 text-2xl text-slate-700 leading-relaxed font-medium">
+                        <li>⛪ <span class="highlight">教堂巡禮：</span> 參觀教堂壁畫。傍晚拍鴿子飛過的經典夜景。</li>
+                        <li>🐅 <span class="highlight">下午：</span> 東北虎林園觀虎，或極地公園欣賞白鯨表演。</li>
+                        <li>🥟 <span class="highlight">行程總結：</span> 東方餃子王，品嚐酸菜油滋了與鮁魚餡餃子。</li>
+                    </ul>
+                </div>
+                <img src="hrb_5.jpg" class="uniform-img">
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-16 text-center text-slate-400 text-xl border-t bg-slate-50">
+        © 2026 臺灣旅人登陸計劃
+    </footer>
+</body>
+</html>
